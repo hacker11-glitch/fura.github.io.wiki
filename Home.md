@@ -2,7 +2,7 @@ site 4 me. not 4 ya
 
 ## about this guy
 
-![it's me](https://drive.google.com/file/d/1HFA3p_3ATwqlw7-3SJ0ns0yY-w5tM6NO/view?usp=drive_link)
+![it doesn't mean....](https://ibb.co.com/YWjScg2)
 
 ### good thing about this guy
 
